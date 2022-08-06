@@ -1,8 +1,8 @@
-$ git checkout master  
-$ git pull  
-$ git checkout \<workingbranchname>  
-$ git merge master  
-$ git push  
+git checkout master  
+git pull  
+git checkout \<workingbranchname>  
+git merge master  
+git push  
 
 # update working branch from repository and keeping local changes
 
@@ -28,8 +28,8 @@ or
 git update-index --assume-unchanged "\<path to file from root>"  
 
 # create new branch from another existing branch
-.
- 	-- if not already cloned  
+
+&#8209;- if not already cloned  
 git clone <repository to clone>  
 	-- change into directory  
 git fetch --all  
