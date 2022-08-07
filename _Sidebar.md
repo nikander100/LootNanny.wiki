@@ -1,3 +1,4 @@
+![](https://github.com/nikander100/LootNanny/blob/FAP_Integration/docs/img/LootNanny.png)
 ***
 * [[Home]]
 * [[Setup|Quick-Setup]]
